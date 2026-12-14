@@ -12,3 +12,6 @@ print(df)
 
 # select 1 row from dataframe
 print(df.loc[0])
+
+# select multiple rows from dataframe
+print(df.loc[0:3])
