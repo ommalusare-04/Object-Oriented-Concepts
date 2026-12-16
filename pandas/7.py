@@ -33,3 +33,5 @@ print()
 print("drop a column")
 df.drop(columns=["average"],inplace=True)
 print(df)
+
+
